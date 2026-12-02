@@ -16,3 +16,13 @@ npm run dev
 ```
 
 Open `http://localhost:3000` to view the site.
+
+## Fonts
+
+The Pangea Afrikan trial fonts in `public/fonts/` are not committed (license). Place the licensed `.otf` files there locally; without them the site falls back to system fonts.
+
+## Maintenance
+
+- `npm run typecheck` — TypeScript check
+- GitHub Actions (`.github/workflows/ci.yml`) runs audit, type-check and build on every push/PR to `main`
+- Dependabot (`.github/dependabot.yml`) opens weekly dependency update PRs
