@@ -47,7 +47,7 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
       <div className="flex items-end justify-between gap-3 pt-1">
         <div>
           <p
-            className="text-[0.83rem] font-semibold text-[#111113] leading-snug"
+            className="text-[0.83rem] font-medium text-[#111113] leading-snug"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             {item.name}
@@ -82,7 +82,7 @@ export default function TestimonialsSection() {
           >
             <div>
               <span
-                className="text-xs sm:text-[0.8rem] font-bold tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
+                className="text-xs sm:text-[0.8rem] font-medium tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
                 style={{ fontFamily: "var(--font-headline)" }}
               >
                 TESTIMONIALS
@@ -92,12 +92,12 @@ export default function TestimonialsSection() {
                 className="text-3xl sm:text-4xl md:text-[2.65rem] tracking-[-0.035em] leading-[1.15]"
                 style={{ fontFamily: "var(--font-headline)" }}
               >
-                <span className="text-[#9ca3af] font-medium block">
+                <span className="text-[#9ca3af] font-normal block">
                   Real words from those
                 </span>
                 <span className="block mt-0.5">
-                  <span className="text-[#9ca3af] font-medium">who </span>
-                  <span className="text-[#0f0f11] font-bold">trusted my work</span>
+                  <span className="text-[#9ca3af] font-normal">who </span>
+                  <span className="text-[#0f0f11] font-medium">trusted my work</span>
                 </span>
               </h2>
             </div>

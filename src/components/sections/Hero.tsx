@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
+import { SITE_META } from "@/data/site";
 import VideoShowcase from "./VideoShowcase";
 
 function RollText({ text }: { text: string }) {
@@ -26,12 +27,12 @@ function RollArrow() {
     <span className="relative inline-flex flex-col h-[1.2em] w-[18px] overflow-hidden flex-shrink-0">
       <ArrowRight
         size={18}
-        strokeWidth={2.4}
+        strokeWidth={2.2}
         className="transition-transform duration-300 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:-translate-y-full group-hover:translate-x-full"
       />
       <ArrowRight
         size={18}
-        strokeWidth={2.4}
+        strokeWidth={2.2}
         className="absolute top-0 transition-transform duration-300 ease-[cubic-bezier(0.76,0,0.24,1)] translate-y-full -translate-x-full group-hover:translate-y-0 group-hover:translate-x-0"
         aria-hidden="true"
       />
@@ -57,17 +58,17 @@ export default function Hero() {
             <span>Hey, I&apos;m Saif Ali</span>
           </motion.div>
 
-          {/* Main Headline - Kept strictly on 2 lines across viewports */}
+          {/* Main Headline - Medium-light optical weight (400 / 300) strictly on 2 lines */}
           <motion.h1
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-[clamp(1.32rem,7.1vw,4.5rem)] lg:text-[5rem] xl:text-[5.6rem] font-medium tracking-[-0.035em] leading-[1.08] text-[#0f0f11] max-w-[1120px] mx-auto"
+            className="text-[clamp(1.32rem,7.1vw,4.5rem)] lg:text-[5rem] xl:text-[5.6rem] font-normal tracking-[-0.035em] leading-[1.08] text-[#0f0f11] max-w-[1120px] mx-auto"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             <span className="block whitespace-nowrap">I build websites &amp; design</span>
             <span className="block whitespace-nowrap">
-              brands, <span className="text-[#8e8e93] font-normal">brick by brick.</span>
+              brands, <span className="text-[#8e8e93] font-light">brick by brick.</span>
             </span>
           </motion.h1>
 
@@ -91,7 +92,9 @@ export default function Hero() {
             className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-10 sm:mb-20"
           >
             <a
-              href="#resume"
+              href={SITE_META.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2.5 sm:gap-3 bg-[#ff5722] hover:bg-[#f4511e] text-white px-6 py-3 sm:px-9 sm:py-4 rounded-full text-sm sm:text-lg font-medium tracking-tight transition-colors duration-200 cursor-pointer shadow-[0_4px_16px_rgba(255,87,34,0.25)] hover:shadow-[0_8px_24px_rgba(255,87,34,0.35)]"
               style={{ fontFamily: "var(--font-headline)" }}
             >
@@ -100,11 +103,13 @@ export default function Hero() {
             </a>
 
             <a
-              href="#work"
+              href={SITE_META.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2.5 sm:gap-3 bg-white hover:bg-gray-50 text-[#18181b] border border-gray-200/90 px-6 py-3 sm:px-9 sm:py-4 rounded-full text-sm sm:text-lg font-medium tracking-tight transition-colors duration-200 cursor-pointer"
               style={{ fontFamily: "var(--font-headline)" }}
             >
-              <RollText text="My Work" />
+              <RollText text="LinkedIn" />
               <RollArrow />
             </a>
           </motion.div>

@@ -23,9 +23,14 @@ function ProjectCard({ project, index }: { project: SelectedProjectItem; index: 
     return () => clearInterval(interval);
   }, [isHovered, project.slides.length]);
 
+  const isExternal = Boolean(project.link?.startsWith("http"));
+
   return (
     <motion.a
       href={project.link || "#"}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
+      aria-label={isExternal ? `Visit ${project.title} website` : project.title}
       initial={{ opacity: 0, y: 25 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
@@ -35,7 +40,7 @@ function ProjectCard({ project, index }: { project: SelectedProjectItem; index: 
       className="group relative flex flex-col justify-between bg-[#f4f5f7] hover:bg-[#ebedf1] rounded-3xl sm:rounded-[32px] p-5 sm:p-8 pb-0 overflow-hidden border border-gray-200/70 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_45px_rgba(0,0,0,0.08)] transition-all duration-500 h-[350px] sm:h-[460px] md:h-[500px]"
     >
       <div className="z-10 pr-10 sm:pr-12">
-        <h3 className="text-xl sm:text-3xl font-bold tracking-tight text-[#111113]">
+        <h3 className="text-xl sm:text-3xl font-medium tracking-tight text-[#111113]">
           {project.title}
         </h3>
         <p className="text-xs sm:text-base text-gray-500 mt-1 font-normal line-clamp-1">
@@ -128,12 +133,12 @@ export default function SelectedWork() {
           transition={{ duration: 0.6 }}
           className="mb-8 sm:mb-10"
         >
-          <span className="text-xs sm:text-[0.8rem] font-bold tracking-wider text-[#ff5722] uppercase block mb-2 font-mono">
+          <span className="text-xs sm:text-[0.8rem] font-medium tracking-wider text-[#ff5722] uppercase block mb-2 font-mono">
             HIGH QUALITY PROJECTS
           </span>
 
           <h2
-            className="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-[-0.035em] text-[#0f0f11]"
+            className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-[-0.035em] text-[#0f0f11]"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             Selected <span className="text-[#a1a1aa] font-normal">Work</span>

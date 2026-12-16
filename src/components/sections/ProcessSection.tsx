@@ -104,7 +104,7 @@ export default function ProcessSection() {
           className="mb-14 sm:mb-20"
         >
           <span
-            className="text-xs sm:text-[0.8rem] font-bold tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
+            className="text-xs sm:text-[0.8rem] font-medium tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             HOW I WORK
@@ -114,8 +114,8 @@ export default function ProcessSection() {
             className="text-3xl sm:text-5xl md:text-[3.25rem] lg:text-[3.6rem] tracking-[-0.035em] leading-[1.1]"
             style={{ fontFamily: "var(--font-headline)" }}
           >
-            <span className="text-[#9ca3af] font-medium block">Simple steps,</span>
-            <span className="text-[#0f0f11] font-bold block mt-0.5">
+            <span className="text-[#9ca3af] font-normal block">Simple steps,</span>
+            <span className="text-[#0f0f11] font-medium block mt-0.5">
               extraordinary result.
             </span>
           </h2>
@@ -141,7 +141,7 @@ export default function ProcessSection() {
                 </div>
 
                 <h3
-                  className="text-lg sm:text-xl font-bold tracking-tight text-[#0f0f11] mb-2.5"
+                  className="text-lg sm:text-xl font-medium tracking-tight text-[#0f0f11] mb-2.5"
                   style={{ fontFamily: "var(--font-headline)" }}
                 >
                   {step.title}

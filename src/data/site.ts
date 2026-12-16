@@ -4,6 +4,13 @@ export interface NavLinkItem {
   sectionId: string;
 }
 
+export interface PartnerLogoItem {
+  id: string;
+  name: string;
+  src: string;
+  heightClass: string;
+}
+
 export interface SelectedProjectItem {
   id: string;
   title: string;
@@ -38,7 +45,10 @@ export const SITE_META = {
   name: "Saif Ali",
   title: "Saif Ali Portfolio",
   email: "mesaifalee@gmail.com",
+  resumeUrl: "/resume/Saif-Ali-Resume.pdf",
+  linkedinUrl: "https://www.linkedin.com/in/mesaifalee/",
   whatsappDisplay: "+92 327 9986176",
+  whatsappNumber: "923279986176",
   whatsappUrl: "https://wa.me/923279986176",
   copyrightYear: 2026,
   socials: [
@@ -56,6 +66,75 @@ export const NAV_LINKS: NavLinkItem[] = [
   { name: "Faqs", href: "/#faqs", sectionId: "faqs" },
 ];
 
+export const PARTNER_LOGOS: PartnerLogoItem[] = [
+  {
+    id: "hala-technology",
+    name: "Hala Technology",
+    src: "/images/partners/hala-technology.png",
+    heightClass: "h-6 sm:h-7 md:h-8",
+  },
+  {
+    id: "scaliify",
+    name: "Scaliify",
+    src: "/images/partners/scaliify.png",
+    heightClass: "h-6 sm:h-7 md:h-8",
+  },
+  {
+    id: "restora",
+    name: "Restora",
+    src: "/images/partners/restora.png",
+    heightClass: "h-5 sm:h-6 md:h-7",
+  },
+  {
+    id: "reset",
+    name: "Reset Men's Salon",
+    src: "/images/partners/reset.png",
+    heightClass: "h-8 sm:h-9 md:h-10",
+  },
+  {
+    id: "siha",
+    name: "SIHA",
+    src: "/images/partners/siha.png",
+    heightClass: "h-5 sm:h-6 md:h-7",
+  },
+  {
+    id: "la-beaute",
+    name: "la beauté.",
+    src: "/images/partners/la-beaute.png",
+    heightClass: "h-6 sm:h-7 md:h-8",
+  },
+  {
+    id: "mehzcla",
+    name: "MEHZCLA Coastal Experience",
+    src: "/images/partners/mehzcla.png",
+    heightClass: "h-10 sm:h-11 md:h-12",
+  },
+  {
+    id: "nrtc",
+    name: "NRTC",
+    src: "/images/partners/nrtc.png",
+    heightClass: "h-10 sm:h-12 md:h-13",
+  },
+  {
+    id: "orsanix",
+    name: "ORSANIX",
+    src: "/images/partners/orsanix.png",
+    heightClass: "h-5 sm:h-6 md:h-7",
+  },
+  {
+    id: "mahhir-360",
+    name: "Mahhir 360",
+    src: "/images/partners/mahhir-360.png",
+    heightClass: "h-9 sm:h-10 md:h-11",
+  },
+  {
+    id: "devloom",
+    name: "DevLoom",
+    src: "/images/partners/devloom.png",
+    heightClass: "h-8 sm:h-9 md:h-10",
+  },
+];
+
 export const SELECTED_PROJECTS: SelectedProjectItem[] = [
   {
     id: "reset-mens-salon",
@@ -65,17 +144,27 @@ export const SELECTED_PROJECTS: SelectedProjectItem[] = [
       "/images/Mockups Showcase/Showcase1.png",
       "/images/Mockups Showcase/subashowcase1.png",
     ],
-    link: "#",
+    link: "https://resetmensalon.ae/",
   },
   {
-    id: "devflow",
-    title: "DEVFLOW",
-    subtitle: "Developer workspace with GitHub integration and sprint Kanban",
+    id: "restora",
+    title: "RESTORA",
+    subtitle: "Luxury at-home massage and wellness booking experience in Dubai",
     slides: [
-      "/images/Mockups Showcase/Card 2/Showcase2.png",
-      "/images/Mockups Showcase/Card 2/subshowecase2.png",
+      "/images/Mockups Showcase/Restora/restora-showcase.png",
+      "/images/Mockups Showcase/Restora/restora-subshowcase.png",
     ],
-    link: "#",
+    link: "https://www.restora.ae/",
+  },
+  {
+    id: "siha",
+    title: "SIHA",
+    subtitle: "Curated botanical skincare storefront and guided routine finder",
+    slides: [
+      "/images/Mockups Showcase/Siha/siha-showcase.png",
+      "/images/Mockups Showcase/Siha/siha-subshowcase.png",
+    ],
+    link: "https://siha.com.au/",
   },
   {
     id: "hala-technology",
@@ -85,14 +174,7 @@ export const SELECTED_PROJECTS: SelectedProjectItem[] = [
       "/images/Mockups Showcase/Card3/showcase3.png",
       "/images/Mockups Showcase/Card3/subshowcase3.png",
     ],
-    link: "#",
-  },
-  {
-    id: "swisstime-desktop",
-    title: "SWISS TIME HOUSE",
-    subtitle: "Kerala's oldest and largest authorized watch retailer, founded in 1946.",
-    slides: ["/images/swisstime-desktop-slide-1.png"],
-    link: "#",
+    link: "https://halatechnology.ae/",
   },
 ];
 
@@ -252,22 +334,16 @@ export const CONTACT_FORM_OPTIONS = {
     "No-Code Development (Framer / Webflow)",
     "Custom Web App / SaaS Product",
   ],
-  budgets: [
-    "Under $2,000",
-    "$2,000 – $5,000",
-    "$5,000 – $10,000",
-    "$10,000+",
-  ],
   timelines: ["Immediately", "Within a month", "Not sure yet"],
   sources: ["LinkedIn", "Behance", "GitHub", "Referral", "Other"],
   bannerImages: [
     "/images/Mockups Showcase/Showcase1.png",
     "/images/best-project-1.png",
-    "/images/Mockups Showcase/Card 2/Showcase2.png",
+    "/images/Mockups Showcase/Restora/restora-showcase.png",
     "/images/best-project-3.png",
-    "/images/Mockups Showcase/Card3/showcase3.png",
+    "/images/Mockups Showcase/Siha/siha-showcase.png",
     "/images/best-project-4.png",
-    "/images/best-project-2.png",
+    "/images/Mockups Showcase/Card3/showcase3.png",
     "/images/best-project-5.png",
   ],
 } as const;

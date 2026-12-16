@@ -18,7 +18,7 @@ export default function Footer() {
         {/* Top Centered CTA Content */}
         <div className="relative z-10 max-w-[1360px] mx-auto px-6 pt-20 sm:pt-28 md:pt-32 pb-12 sm:pb-16 flex flex-col items-center text-center">
           <h2
-            className="text-3xl sm:text-5xl md:text-[3.35rem] font-medium tracking-[-0.03em] leading-[1.12] text-white max-w-[680px]"
+            className="text-3xl sm:text-5xl md:text-[3.35rem] font-normal tracking-[-0.03em] leading-[1.12] text-white max-w-[680px]"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             Your vision deserves the

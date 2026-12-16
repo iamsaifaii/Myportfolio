@@ -40,7 +40,7 @@ export default function FaqSection() {
           className="mb-10 sm:mb-12"
         >
           <span
-            className="text-xs sm:text-[0.8rem] font-bold tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
+            className="text-xs sm:text-[0.8rem] font-medium tracking-[0.14em] text-[#ff5722] uppercase block mb-2.5 font-mono"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             FAQS
@@ -50,8 +50,8 @@ export default function FaqSection() {
             className="text-3xl sm:text-5xl md:text-[3.25rem] tracking-[-0.035em] leading-[1.1]"
             style={{ fontFamily: "var(--font-headline)" }}
           >
-            <span className="text-[#9ca3af] font-medium block">Frequently</span>
-            <span className="text-[#0f0f11] font-bold block mt-0.5">
+            <span className="text-[#9ca3af] font-normal block">Frequently</span>
+            <span className="text-[#0f0f11] font-medium block mt-0.5">
               asked questions
             </span>
           </h2>

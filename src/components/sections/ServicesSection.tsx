@@ -115,18 +115,18 @@ export default function ServicesSection() {
           className="text-center mb-12 sm:mb-16 md:mb-20"
         >
           <span
-            className="text-xs sm:text-[0.8rem] font-bold tracking-[0.14em] text-[#ff5722] uppercase block mb-3 font-mono"
+            className="text-xs sm:text-[0.8rem] font-medium tracking-[0.14em] text-[#ff5722] uppercase block mb-3 font-mono"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             MY SERVICES
           </span>
 
           <h2
-            className="text-3xl sm:text-5xl md:text-[3.5rem] lg:text-[3.75rem] font-bold tracking-[-0.035em] leading-[1.12]"
+            className="text-3xl sm:text-5xl md:text-[3.5rem] lg:text-[3.75rem] font-medium tracking-[-0.035em] leading-[1.12]"
             style={{ fontFamily: "var(--font-headline)" }}
           >
             <span className="text-[#0f0f11] block">All the things you need</span>
-            <span className="text-[#9ca3af] font-medium block mt-1">under one roof</span>
+            <span className="text-[#9ca3af] font-normal block mt-1">under one roof</span>
           </h2>
         </motion.div>
 
@@ -150,7 +150,7 @@ export default function ServicesSection() {
                 </div>
 
                 <h3
-                  className="text-sm sm:text-[0.95rem] font-bold tracking-tight text-[#0f0f11] uppercase mb-2.5"
+                  className="text-sm sm:text-[0.95rem] font-medium tracking-tight text-[#0f0f11] uppercase mb-2.5"
                   style={{ fontFamily: "var(--font-headline)" }}
                 >
                   {service.title}
@@ -179,10 +179,10 @@ export default function ServicesSection() {
               className="text-2xl sm:text-3xl md:text-[2.2rem] lg:text-[2.35rem] leading-[1.24] tracking-[-0.035em] text-center lg:text-left flex-shrink-0"
               style={{ fontFamily: "var(--font-headline)" }}
             >
-              <span className="text-[#8e8e93] font-medium block">
+              <span className="text-[#8e8e93] font-normal block">
                 New services are on the
               </span>
-              <span className="text-[#0f0f11] font-bold block mt-1">
+              <span className="text-[#0f0f11] font-medium block mt-1">
                 way, Slowly but surely
               </span>
             </div>

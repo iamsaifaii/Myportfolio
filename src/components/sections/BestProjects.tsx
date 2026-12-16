@@ -24,7 +24,7 @@ export default function BestProjects() {
               [ 01/Projects ]
             </span>
             <h2
-              className="text-3xl sm:text-5xl md:text-[3.5rem] font-bold tracking-tight text-[#0f0f11] leading-none"
+              className="text-3xl sm:text-5xl md:text-[3.5rem] font-medium tracking-tight text-[#0f0f11] leading-none"
               style={{ fontFamily: "var(--font-headline)" }}
             >
               Best Project
@@ -33,7 +33,7 @@ export default function BestProjects() {
 
           <div className="select-none">
             <span
-              className="text-xl sm:text-3xl md:text-4xl font-semibold text-[#18181b] tracking-tight"
+              className="text-xl sm:text-3xl md:text-4xl font-medium text-[#18181b] tracking-tight"
               style={{ fontFamily: "var(--font-headline)" }}
             >
               &copy;2026
@@ -59,7 +59,7 @@ export default function BestProjects() {
             >
               <div className="absolute top-3.5 left-3.5 sm:top-5 sm:left-5 z-20 select-none">
                 <span
-                  className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[11px] sm:text-xs font-semibold text-[#18181b] shadow-sm border border-gray-100 tracking-tight transition-transform duration-300 group-hover:scale-105"
+                  className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[11px] sm:text-xs font-medium text-[#18181b] shadow-sm border border-gray-100 tracking-tight transition-transform duration-300 group-hover:scale-105"
                   style={{ fontFamily: "var(--font-headline)" }}
                 >
                   {project.tag}

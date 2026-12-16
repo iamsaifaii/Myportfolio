@@ -9,8 +9,8 @@ interface SaifWordmarkProps {
 }
 
 /**
- * Geometric faceted block wordmark ("saif ali") preserving the exact visual
- * weight, 45-degree chamfered brick facets, and top-right subtitle lockup.
+ * Geometric faceted block wordmark ("SAIF ali") rendered with single unified paths
+ * per letter to avoid subpixel seams while preserving chamfered brick facets.
  */
 export function SaifWordmark({
   className = "w-full h-auto",
@@ -22,55 +22,54 @@ export function SaifWordmark({
 
   return (
     <svg
-      viewBox="0 0 580 266"
+      viewBox="0 0 564 258"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      shapeRendering="geometricPrecision"
       className={className}
       aria-hidden="true"
     >
-      {/* Letter 's': uniform geometric block bars with 45-deg chamfered corners */}
+      {/* Capital 'S': chamfered geometric brick block */}
       <g>
-        <polygon points="8,134 46,96 156,96 156,134" fill={color} />
-        <polygon points="8,96 46,96 8,134" fill={color} fillOpacity={accentOpacity} />
-        <rect x="8" y="134" width="50" height="62" fill={color} />
-        <rect x="58" y="159" width="98" height="37" fill={color} />
-        <rect x="106" y="196" width="50" height="26" fill={color} />
-        <polygon points="8,222 156,222 118,260 8,260" fill={color} />
-        <polygon points="118,260 156,260 156,222" fill={color} fillOpacity={accentOpacity} />
-      </g>
-
-      {/* Letter 'a': right stem + chamfered top arm + open rectangular bowl */}
-      <g>
-        <rect x="276" y="96" width="52" height="164" fill={color} />
-        <polygon points="180,136 220,96 276,96 276,136" fill={color} />
-        <polygon points="180,96 220,96 180,136" fill={color} fillOpacity={accentOpacity} />
         <path
-          d="M176 196L208 164H276V194H226V226H276V260H176V196Z"
+          d="M52 70H148V114H56V140H148V208L104 252H8V208H100V182H8V114L52 70Z"
           fill={color}
         />
+        <polygon points="8,70 52,70 8,114" fill={color} fillOpacity={accentOpacity} />
+        <polygon points="104,252 148,252 148,208" fill={color} fillOpacity={accentOpacity} />
       </g>
 
-      {/* Letter 'i': square block dot + 45-deg beveled vertical stem */}
+      {/* Capital 'A': chamfered architectural arch + crossbar */}
       <g>
-        <rect x="348" y="28" width="52" height="52" fill={color} />
-        <polygon points="400,96 400,260 348,260 348,148" fill={color} />
+        <path
+          d="M218 70H316V252H266V194H216V252H166V122L218 70ZM216 112V152H266V112H216Z"
+          fill={color}
+        />
+        <polygon points="166,70 218,70 166,122" fill={color} fillOpacity={accentOpacity} />
       </g>
 
-      {/* Letter 'f': tall chamfered stem + top arm + crossbar */}
+      {/* Capital 'I': chamfered pillar */}
       <g>
-        <polygon points="426,104 474,56 478,56 478,260 426,260" fill={color} />
-        <polygon points="426,56 474,56 426,104" fill={color} fillOpacity={accentOpacity} />
-        <rect x="478" y="56" width="90" height="42" fill={color} />
-        <rect x="418" y="142" width="122" height="40" fill={color} />
+        <polygon points="336,116 382,70 388,70 388,252 336,252" fill={color} />
+        <polygon points="336,70 382,70 336,116" fill={color} fillOpacity={accentOpacity} />
       </g>
 
-      {/* 'ali' label tucked neatly in top-right position above 'f' */}
+      {/* Capital 'F': chamfered vertical stem + top & middle arms */}
+      <g>
+        <path
+          d="M456 70H552V114H460V146H534V188H460V252H408V118L456 70Z"
+          fill={color}
+        />
+        <polygon points="408,70 456,70 408,118" fill={color} fillOpacity={accentOpacity} />
+      </g>
+
+      {/* 'ali' tucked neatly at top-right above 'F' */}
       <text
-        x="568"
-        y="42"
+        x="552"
+        y="50"
         textAnchor="end"
         fill={subtitleFill}
-        fontSize="50"
+        fontSize="48"
         fontWeight="400"
         letterSpacing="-0.02em"
         style={{ fontFamily: "var(--font-headline), sans-serif" }}
@@ -87,7 +86,7 @@ interface BrandBadgeProps {
 }
 
 /**
- * High-resolution circular brand emblem using Saif Ali's crisp vector-sharpened logo.
+ * High-resolution circular brand emblem using Saif Ali's crisp brand mark.
  */
 export function BrandBadge({ size = 56, className = "" }: BrandBadgeProps) {
   return (
